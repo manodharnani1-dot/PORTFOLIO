@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Verdana;
+    scroll-behavior: smooth;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.links a:hover {
+    color: yellow;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.card {
+    background-color: rgba(255,255,255,0.1);
+    margin: 40px auto;
+    padding: 30px;
+    width: 70%;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
